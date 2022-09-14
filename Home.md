@@ -14,6 +14,7 @@ Changes in nlaws-wip branch
 ## bug fixes
 - PV `kvarlimit` -> `kvarmax` (name change in openDSS)
 - replace all special characters with underscore in object names written to .dss files (openDSS does not allow special characters in object names)
+-add PowerSource nominal voltage to Voltagebases
 
 ## improvements
 - improved logging, debug messages, doc strings, comments
