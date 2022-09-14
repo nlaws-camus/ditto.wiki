@@ -9,6 +9,7 @@ Changes in nlaws-wip branch
 - improved logging, debug messages, doc strings, comments
 - handle load power factor <= 0
 - add parser for TRANSFORMER BYPHASE SETTING
+- add `Winding.base_voltage` field to distinguish the basis for per-unit calculations from actual voltage settings on transformers
 
 # OpenDSS Writer
 ## bug fixes
@@ -18,3 +19,4 @@ Changes in nlaws-wip branch
 
 ## improvements
 - improved logging, debug messages, doc strings, comments
+- add `Winding.base_voltage` to list of `Voltagebases`
