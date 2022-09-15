@@ -4,6 +4,9 @@ Changes in nlaws-wip branch
 # CYME Reader
 ## bug fixes
 - parse TRANSFORMER SETTING taps correctly
+- regulator nominal voltages were not scaled correctly
+- was setting all SOURCE EQUIVALENT nodes to the source bus (in other words was only handling a single feeder)
+   - can now handle a substation with feeder(s) [needs validation with multiple feeders]
 
 ## improvements
 - improved logging, debug messages, doc strings, comments
