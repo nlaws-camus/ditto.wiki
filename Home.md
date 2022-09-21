@@ -7,12 +7,16 @@ Changes in nlaws-wip branch
 - regulator nominal voltages were not scaled correctly
 - was setting all SOURCE EQUIVALENT nodes to the source bus (in other words was only handling a single feeder)
    - can now handle a substation with feeder(s) [needs validation with multiple feeders]
+- handle sections with single phase regulators correctly
+    - for example, for the IEEE13 system the Cyme reader was chaining single phase regulators together that should be in parallel between nodes
+- 
 
 ## improvements
 - improved logging, debug messages, doc strings, comments
 - handle load power factor <= 0
 - add parser for TRANSFORMER BYPHASE SETTING
 - add `Winding.base_voltage` field to distinguish the basis for per-unit calculations from actual voltage settings on transformers
+- use `@staticmethods` for static methods
 
 # OpenDSS Writer
 ## bug fixes
@@ -23,3 +27,11 @@ Changes in nlaws-wip branch
 ## improvements
 - improved logging, debug messages, doc strings, comments
 - add `Winding.base_voltage` to list of `Voltagebases`
+- implement unbalanced loads
+    - was summing all phase loads and only modeling balanced loads
+
+# General
+- `system_structure_modifier` now uses `set_nominal_voltages_recur` as recommended in the comments
+    - remove broken, unused `set_nominal_voltages` method
+    - add warning when changing node `nominal_voltage`
+
