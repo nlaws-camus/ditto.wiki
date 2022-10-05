@@ -3,6 +3,7 @@ Changes in nlaws-wip branch
 
 # CYME Reader
 ## bug fixes
+- handle LoadModelID (was adding up multiple LoadModelIDs when it should only use one)
 - parse TRANSFORMER SETTING taps correctly
 - regulator nominal voltages were not scaled correctly
 - was setting all SOURCE EQUIVALENT nodes to the source bus (in other words was only handling a single feeder)
@@ -17,6 +18,10 @@ Changes in nlaws-wip branch
 - add parser for TRANSFORMER BYPHASE SETTING
 - add `Winding.base_voltage` field to distinguish the basis for per-unit calculations from actual voltage settings on transformers
 - use `@staticmethods` for static methods
+
+## tests
+- add test for load.nominal_voltage
+
 
 # OpenDSS Writer
 ## bug fixes
@@ -34,6 +39,8 @@ Changes in nlaws-wip branch
 - implement unbalanced loads
     - was summing all phase loads and only modeling balanced loads
 - close the Lines.dss file after writing
+
+
 
 # General
 - `system_structure_modifier` now uses `set_nominal_voltages_recur` as recommended in the comments
