@@ -40,6 +40,8 @@ Changes in nlaws-wip branch
     - was summing all phase loads and only modeling balanced loads
 - close the Lines.dss file after writing
 
+## tests
+- add test for writing unbalanced loads
 
 
 # General
